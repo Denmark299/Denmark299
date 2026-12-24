@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey, I'm Denmark299 🏔️
 
-<!--
-**Denmark299/Denmark299** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer. Weekend hacker.
 
-Here are some ideas to get you started:
+I'm a web developer. Code. Coffee. Repeat. Writing from Kyiv, Ukraine.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm up to
+
+- 🔨 Building a parser for an obscure format
+- 📚 Learning Rust and Zig
+
+## Things I'm into
+
+- CSS
+- web performance
+- Python
+
+## Languages
+
+- Speaks Polish, Bulgarian & a bit of Serbian
+
+## Toolbox
+
+- Swift
+- Python
+- JavaScript & React
+- Kotlin & Android
+- Python & Flask
